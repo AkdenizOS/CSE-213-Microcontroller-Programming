@@ -1,0 +1,54 @@
+<header class="lesson-head">
+  <span class="chip chip--vize">Vize</span> <a href="../resources/slides/06-arithmetic-and-logic-instructions.pdf">Slayt 06 ↗</a>
+  <h1>Bayraklar, bölme ve EBOB</h1>
+  <p class="lead">Aynı toplamın işaretli ve işaretsiz yorumlarını karşılaştır. Lab 03’te bölmeden kalanla EBOB bul.</p>
+</header>
+<article class="lesson">
+  <section class="lsec" id="aritmetik-1" data-min="3">
+    <h2>Taşmayı yorumla</h2>
+    <p>Sekiz bitlik 7FH + 01H işlemi 80H üretir. İşaretsiz 128 sığar. İşaretli +128 sığmaz ve sonuç −128 görünür.</p>
+    <div class="box box--intuition">Elde bayrağı (carry flag, CF) sıfır, işaretli taşma bayrağı (overflow flag, OF) birdir. FFH + 01H için tam tersi olur.</div>
+    <div class="quiz" id="aritmetik-test-1">
+      <p class="quiz__q">8 bitte FFH + 01H hangi sonucu verir?</p>
+      <button class="quiz__opt" data-correct>00H ve CF=1<span class="why">Dokuzuncu bit elde olur.</span></button>
+      <button class="quiz__opt">00H ve CF=0<span class="why">Sıfır sonucu elde bilgisini silmez.</span></button>
+    </div>
+  </section>
+  <section class="lsec" id="aritmetik-2" data-min="3">
+    <h2>Kalanı sonraki adıma taşı</h2>
+    <p>Lab 03 için 48 ve 18 seç. Öklid algoritmasında (Euclidean algorithm) her adımda bölen yeni bölünen, kalan yeni bölen olur.</p>
+    <div class="box box--example"><code>DIV BX</code> işaretsiz DX:AX değerini BX’e böler. Başlangıç sayısı yalnız AX’teyse DX’i sıfırla. Bölüm AX’e, kalan DX’e gider.</div>
+    <div class="box box--rule">$EBOB(a,b)=EBOB(b,a \bmod b)$ işlemini $b=0$ olduğunda durdur. Son sıfır olmayan bölen EBOB’dur.</div>
+    <div id="iz-aritmetik"></div>
+  </section>
+  <section class="lsec" id="aritmetik-3" data-min="3">
+    <h2>Tek bit sınaması</h2>
+    <p><code>TEST BL,1</code> sadece en düşük biti sınar. BL=6 için 110 ile 001 desenlerinin VE sonucu sıfırdır, ZF=1 olur.</p>
+    <div class="box box--trap">TEST sonucu BL’ye yazmaz. <code>JZ</code> ile çift sayıyı atlayıp tek sayıları toplarken özgün değer elinde kalır.</div>
+    <div class="quiz" id="aritmetik-test-3">
+      <p class="quiz__q">TEST BL,1 öncesi BL=5 ise sonrasında BL nedir?</p>
+      <button class="quiz__opt">1<span class="why">Bu değer VE işleminin geçici sonucudur.</span></button>
+      <button class="quiz__opt" data-correct>5<span class="why">Yalnız bayraklar güncellenir.</span></button>
+    </div>
+    <div data-exam-ref="quiz-3-3"></div>
+  </section>
+</article>
+<script>
+(() => {
+  const frames = [];
+  let a = 48, b = 18;
+  while (b !== 0) {
+    const r = a % b;
+    frames.push({state: a + " = " + Math.floor(a/b) + " × " + b + " + " + r, caption: "Sonraki çift (" + b + ", " + r + ")"});
+    [a, b] = [b, r];
+  }
+  frames.push({state: "EBOB = " + a, caption: "Kalan sıfır. Bölme burada biter."});
+  Lab.stepper(document.getElementById("iz-aritmetik"), {
+    frames,
+    render(frame, index, stage) {
+      stage.style.color = "var(--fg)";
+      stage.textContent = frame.state;
+    }
+  });
+})();
+</script>

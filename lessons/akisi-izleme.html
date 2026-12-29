@@ -1,0 +1,57 @@
+<header class="lesson-head">
+  <span class="chip chip--final">Final</span> <a href="../resources/slides/07-program-control-instructions.pdf">Slayt 07 ↗</a>
+  <h1>Dallanma ve döngüler</h1>
+  <p class="lead">Bir dizinin en büyük elemanını bulurken her turda AX, SI ve CX değerlerini tahmin et.</p>
+</header>
+<article class="lesson">
+  <section class="lsec" id="akisi-izleme-1" data-min="3">
+    <h2>Karşılaştırmanın yönünü seç</h2>
+    <p><code>CMP AX,BX</code> bayrakları AX − BX üzerinden ayarlar. AX=FFFFH, BX=1 ise işaretli karşılaştırmada −1 küçüktür. İşaretsiz karşılaştırmada 65535 büyüktür.</p>
+    <div class="box box--intuition">İşaretli küçük (jump if less) için JL, işaretsiz küçük (jump if below) için JB kullan. Bu örnekte yalnız JL dallanır.</div>
+    <div class="quiz" id="akisi-izleme-test-1">
+      <p class="quiz__q">AX=FFFFH ve BX=1 için CMP AX,BX ardından hangi koşul doğrudur?</p>
+      <button class="quiz__opt">JB<span class="why">İşaretsiz yorumda AX daha büyüktür.</span></button>
+      <button class="quiz__opt" data-correct>JL<span class="why">İşaretli yorumda −1 küçüktür.</span></button>
+    </div>
+  </section>
+  <section class="lsec" id="akisi-izleme-2" data-min="3">
+    <h2>İlk eleman zaten okundu</h2>
+    <p>Quiz 3’teki 10, 25, 18, 42, 30, 5 dizisinde AX’i ilk elemanla başlat. SI ikinci sözcüğü göstermeli. Altı elemanın beşi karşılaştırılmayı bekliyor.</p>
+    <div class="box box--example">Her turda aday AX’ten büyükse AX’i yenile. SI iki ilerler. <code>LOOP</code> CX’i bir azaltır ve sıfıra ulaşmadıysa başa döner.</div>
+    <div class="box box--rule">İlk elemanı başlangıç değeri olarak alınan $n$ elemanlı, boş olmayan dizide $n-1$ karşılaştırma yeter. Tek elemanda döngü gövdesini atla.</div>
+    <div id="iz-akisi-izleme"></div>
+  </section>
+  <section class="lsec" id="akisi-izleme-3" data-min="3">
+    <h2>Sonlandırıcıyı dışarıda tut</h2>
+    <p>Lab 06’daki palindrom denetiminde iki uçtan ilerle. Sıfırla sonlanan bir bayt dizisinde DI sıfırı bulduğunda, boş olmayan dizi için bir geri gel.</p>
+    <div class="box box--trap">İlk takası sıfır ile yaparsan dizi başında sonlandırıcı kalır. Boş dizide ise geri gitmeden bitir.</div>
+    <div class="quiz" id="akisi-izleme-test-3">
+      <p class="quiz__q">CX=1 iken LOOP hedef komutu ne yapar?</p>
+      <button class="quiz__opt" data-correct>CX sıfırlanır ve akış sürer.<span class="why">Azaltma testten önce gelir.</span></button>
+      <button class="quiz__opt">Hedefe bir kez dallanır.<span class="why">Dallanma için kalan sayaç sıfırdan farklı olmalı.</span></button>
+    </div>
+    <div data-exam-ref="quiz-3-2"></div>
+  </section>
+</article>
+<script>
+(() => {
+  const frames = [];
+  const values = [10, 25, 18, 42, 30, 5];
+  let ax = values[0];
+  for (const [i, value] of values.entries()) {
+    const update = i === 0 || ax < value;
+    if (update) ax = value;
+    frames.push({
+      state: "AX = " + ax + " · SI = taban + " + (2*i+2) + " · CX = " + (values.length-i-1),
+      caption: "Okunan değer " + value + (update ? " → AX’e yazıldı." : " → AX korundu.")
+    });
+  }
+  Lab.stepper(document.getElementById("iz-akisi-izleme"), {
+    frames,
+    render(frame, index, stage) {
+      stage.style.color = "var(--fg)";
+      stage.textContent = frame.state;
+    }
+  });
+})();
+</script>

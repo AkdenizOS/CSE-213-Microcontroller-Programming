@@ -1,0 +1,33 @@
+<header class="lesson-head">
+  <span class="chip chip--vize">Vize</span> <a href="../resources/slides/05-data-movement-instructions.pdf">Slayt 05 ↗</a>
+  <h1>MOV, LEA ve yığın</h1>
+  <p class="lead">Lab 02’de bir değişkeni kopyalarken adres, içerik ve genişlik seçimlerini ayrı ayrı yap.</p>
+</header>
+<article class="lesson">
+  <section class="lsec" id="tasima-1" data-min="3">
+    <h2>Hangi değer taşındı?</h2>
+    <p>Bir baytlık veri 0250H ofsetinde 41H içersin. <code>LEA SI,veri</code> etkin adresi SI içine yükler. Ardından <code>MOV AL,[SI]</code> hücreyi okur.</p>
+    <div class="box box--intuition">SI=0250H kalır. AL=41H olur. Köşeli parantezi bellek okumasının işareti olarak takip et.</div>
+    <div class="quiz" id="tasima-test-1">
+      <p class="quiz__q">LEA SI,veri komutunda veri etiketinin ofseti 10H ve içeriği 77H ise SI nedir?</p>
+      <button class="quiz__opt">77H<span class="why">İçeriğe erişmek için bellek okuması gerekir.</span></button>
+      <button class="quiz__opt" data-correct>10H<span class="why">LEA ofseti hesaplar.</span></button>
+    </div>
+  </section>
+  <section class="lsec" id="tasima-2" data-min="3">
+    <h2>Sözcüğü yığına koy</h2>
+    <p>SS=0200H, SP=0100H ve BX=4321H olsun. <code>PUSH BX</code> sırasında yığın işaretçisi (stack pointer) iki azalır.</p>
+    <div class="box box--example">Yeni SP=00FEH. 020FEH adresinde 21H, 020FFH adresinde 43H bulunur. İlk adresi yeni SP belirler.</div>
+    <div class="box box--rule">8086’da sıradan MOV için iki bellek işleneni birlikte kullanılamaz. Bir baytı kopyalamak için AL üzerinden iki aktarım yap.</div>
+  </section>
+  <section class="lsec" id="tasima-3" data-min="3">
+    <h2>Geri alma sırası</h2>
+    <p><code>PUSH AX</code>, <code>PUSH BX</code>, <code>POP CX</code> sırasını izle. CX son eklenen BX değerini alır. AX kopyası hâlâ yığındadır.</p>
+    <div class="box box--trap">POP hücreleri sıfırlamaz. SP iki artar ve yığının mantıksal tepesi değişir.</div>
+    <div class="quiz" id="tasima-test-3">
+      <p class="quiz__q">SP=0100H iken iki PUSH ve bir POP sonunda SP nedir?</p>
+      <button class="quiz__opt" data-correct>00FEH<span class="why">Net bir sözcük yığında kalır.</span></button>
+      <button class="quiz__opt">00FCH<span class="why">Bu değer ikinci PUSH sonrasına aittir.</span></button>
+    </div>
+  </section>
+</article>

@@ -1,0 +1,33 @@
+<header class="lesson-head">
+  <span class="chip chip--final">Final</span> <a href="../resources/slides/08-memory-interface.pdf">Slayt 08 ↗</a>
+  <h1>Bellek arayüzü ve adres çözme</h1>
+  <p class="lead">Bir bellek yongasının hangi adreslere yanıt vereceğini başlangıç adresinden ve kapasitesinden çıkar.</p>
+</header>
+<article class="lesson">
+  <section class="lsec" id="bellek-1" data-min="3">
+    <h2>Hücreyi seç</h2>
+    <p>2K × 8 düzeninde bir yongada 2048 satır ve her satırda sekiz bit vardır. Adres girişleri (address lines) satırı seçer. Veri uçları seçilen baytı taşır.</p>
+    <div class="box box--intuition">On adres ucuyla 1024 seçim yapılır. On birinci uç alt ve üst yarıyı ayırır.</div>
+    <div class="quiz" id="bellek-test-1">
+      <p class="quiz__q">4K × 8 yonganın kaç adres girişi gerekir?</p>
+      <button class="quiz__opt" data-correct>12<span class="why">İki üzeri on iki 4096 eder.</span></button>
+      <button class="quiz__opt">8<span class="why">Sekiz, hücrenin veri genişliğidir.</span></button>
+    </div>
+  </section>
+  <section class="lsec" id="bellek-2" data-min="3">
+    <h2>Son adresi dahil et</h2>
+    <p>Bayt adresli bir sistemde 8000H tabanına 2 KiB RAM bağla. Kapasite 0800H bayttır. İlk ofset sıfır olduğu için son ofset 07FFH olur.</p>
+    <div class="box box--example">8000H + 07FFH = 87FFH. 8800H bir sonraki bloğun ilk hücresidir.</div>
+    <div class="box box--rule">$2^n$ hücre için $n$ adres ucu gerekir. Son adres (dahil) = taban + hücre sayısı − 1.</div>
+  </section>
+  <section class="lsec" id="bellek-3" data-min="3">
+    <h2>Aynı hücre iki yerde görünürse</h2>
+    <p>Adres çözücü (decoder) üst bitlerden yonga seçme (chip select) sinyalini üretir. 16 bitlik adres yolunda A15…A11 üst bitleri 10000 olduğunda bu bloğu seç.</p>
+    <div class="box box--trap">A11 denetlenmezse 8000H ve 8800H aynı alt 11 biti taşır ve aynı yongayı seçebilir. Bu adres aynalamasıdır (aliasing).</div>
+    <div class="quiz" id="bellek-test-3">
+      <p class="quiz__q">1000H tabanlı 256 baytın son adresi nedir?</p>
+      <button class="quiz__opt">1100H<span class="why">Bu, bloğun hemen dışındadır.</span></button>
+      <button class="quiz__opt" data-correct>10FFH<span class="why">En büyük ofset FFH olur.</span></button>
+    </div>
+  </section>
+</article>

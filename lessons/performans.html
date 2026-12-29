@@ -1,0 +1,33 @@
+<header class="lesson-head">
+  <span class="chip chip--final">Final</span> <a href="../resources/slides/11-floating-point-numbers.pdf">Slayt 11 ↗</a> · <a href="../resources/slides/12-microprocessor-performance.pdf">Slayt 12 ↗</a>
+  <h1>Kayan nokta ve işlemci performansı</h1>
+  <p class="lead">6,5 sayısını IEEE 754 alanlarına ayır. Ardından bir programın süresini çevrim sayısından hesapla.</p>
+</header>
+<article class="lesson">
+  <section class="lsec" id="performans-1" data-min="3">
+    <h2>İkilik noktayı taşı</h2>
+    <p>6,5 sayısı 4 + 2 + 0,5 olarak ayrılır. İkilik gösterim 110,1 olur. Noktayı iki basamak sola kaydırınca $1{,}101_2 × 2^2$ elde edilir.</p>
+    <div class="box box--intuition">Normalleştirilmiş tek duyarlıklı sayıda (single precision) ilk 1 örtüktür. Kesir alanına 101 ve devamında sıfırlar yazılır.</div>
+    <div class="quiz" id="performans-test-1">
+      <p class="quiz__q">İkilik 101,0 sayısı normalleştirilince gerçek üs kaçtır?</p>
+      <button class="quiz__opt" data-correct>2<span class="why">1,01 ile 2’nin ikinci kuvveti çarpılır.</span></button>
+      <button class="quiz__opt">3<span class="why">Baştaki 1’in soluna kadar kaydırılmaz.</span></button>
+    </div>
+  </section>
+  <section class="lsec" id="performans-2" data-min="3">
+    <h2>Üssü kodla</h2>
+    <p>IEEE 754 binary32 biçiminde 1 işaret, 8 üs, 23 kesir biti vardır. Normal sayılarda üs alanı 127 kaydırma (bias) içerir.</p>
+    <div class="box box--example">6,5 için işaret 0 ve saklanan üs 2 + 127 = 129 olur. Bit alanları <code>0 | 10000001 | 10100000000000000000000</code> şeklindedir.</div>
+    <div class="box box--rule">Normal binary32 sayısının gerçek üssü $E-127$ olur. Sıfır ve 255 üs alanları özel durumlara ayrılmıştır.</div>
+  </section>
+  <section class="lsec" id="performans-3" data-min="3">
+    <h2>Çevrimden saniyeye geç</h2>
+    <p>Bir milyon komut, komut başına ortalama iki çevrim (cycles per instruction, CPI) gerektirsin. 100 MHz işlemcide iki milyon çevrim 0,02 saniye sürer.</p>
+    <div class="box box--trap">200 MHz ile CPI da 4’e çıkarsa süre yine 20 ms olur. Tepki süresi (response time) tek işi, iş hacmi (throughput) birim zamanda biten iş sayısını ölçer.</div>
+    <div class="quiz" id="performans-test-3">
+      <p class="quiz__q">100 MHz işlemcide bir çevrim kaç ns sürer?</p>
+      <button class="quiz__opt">100 ns<span class="why">100 ns, 10 MHz frekansa karşılık gelir.</span></button>
+      <button class="quiz__opt" data-correct>10 ns<span class="why">Süre frekansın tersidir.</span></button>
+    </div>
+  </section>
+</article>

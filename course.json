@@ -1,0 +1,337 @@
+{
+ "version": 2,
+ "code": "CSE 213",
+ "slug": "cse-213",
+ "repo": "CSE-213-Microcontroller-Programming",
+ "title": "Microcontroller Programming",
+ "program": "cse",
+ "year": 2,
+ "lead": "8086 komutlarını yazmaç ve bellek üzerinde izle. Diziler, portlar ve kesmelerle laboratuvar örneklerini çöz, işlemci süresini hesapla.",
+ "start": {
+  "title": "İlk dersten başla",
+  "page": "?konu=veri"
+ },
+ "questions": "exams/questions.json",
+ "parts": [
+  {
+   "title": "Vize",
+   "exam": "vize",
+   "items": [
+    {
+     "kind": "lesson",
+     "slug": "veri",
+     "title": "Veri yolları ve sayı gösterimi",
+     "file": "lessons/veri.html",
+     "min": 9,
+     "desc": "İşlemci 200H adresinden 37H okudu. Bu iki sayıdan hangisi konumu, hangisi karakteri gösteriyor?"
+    },
+    {
+     "kind": "lesson",
+     "slug": "adresleme",
+     "title": "Yazmaçlar ve etkin adres",
+     "file": "lessons/adresleme.html",
+     "min": 9,
+     "desc": "Aynı ofseti BX ve BP ile oku. İki komutun neden farklı hücrelere ulaşabildiğini hesapla."
+    },
+    {
+     "kind": "lesson",
+     "slug": "tasima",
+     "title": "MOV, LEA ve yığın",
+     "file": "lessons/tasima.html",
+     "min": 9,
+     "desc": "Lab 02’de bir değişkeni kopyalarken adres, içerik ve genişlik seçimlerini ayrı ayrı yap."
+    },
+    {
+     "kind": "lesson",
+     "slug": "aritmetik",
+     "title": "Bayraklar, bölme ve EBOB",
+     "file": "lessons/aritmetik.html",
+     "min": 9,
+     "desc": "Aynı toplamın işaretli ve işaretsiz yorumlarını karşılaştır. Lab 03’te bölmeden kalanla EBOB bul."
+    }
+   ]
+  },
+  {
+   "title": "Vize tekrarı",
+   "exam": "vize",
+   "items": [
+    {
+     "kind": "note",
+     "file": "resources/notes/microprocessors/01-intro-to-microprocessor.md",
+     "title": "Mikroişlemciye giriş",
+     "topic": "veri"
+    },
+    {
+     "kind": "note",
+     "file": "resources/notes/microprocessors/02-microprocessor-and-computer.md",
+     "title": "Bilgisayar yapısı",
+     "topic": "veri"
+    },
+    {
+     "kind": "note",
+     "file": "resources/notes/microprocessors/03-microprocessor-architecuture.md",
+     "title": "Mikroişlemci mimarisi",
+     "topic": "adresleme"
+    },
+    {
+     "kind": "note",
+     "file": "resources/notes/microprocessors/04-addressing-modes.md",
+     "title": "Adresleme modları",
+     "topic": "adresleme"
+    },
+    {
+     "kind": "note",
+     "file": "resources/notes/microprocessors/05-data-movement-instruction.md",
+     "title": "Veri taşıma",
+     "topic": "tasima"
+    },
+    {
+     "kind": "note",
+     "file": "resources/notes/microprocessors/06-arithmetic-and-logic-instructions.md",
+     "title": "Aritmetik ve mantık",
+     "topic": "aritmetik"
+    },
+    {
+     "kind": "questions",
+     "title": "Tarihsiz soru derlemesi",
+     "hash": "derleme",
+     "count": 25
+    }
+   ]
+  },
+  {
+   "title": "Final",
+   "exam": "final",
+   "items": [
+    {
+     "kind": "lesson",
+     "slug": "akisi-izleme",
+     "title": "Dallanma ve döngüler",
+     "file": "lessons/akisi-izleme.html",
+     "min": 9,
+     "desc": "Bir dizinin en büyük elemanını bulurken her turda AX, SI ve CX değerlerini tahmin et."
+    },
+    {
+     "kind": "lesson",
+     "slug": "bellek",
+     "title": "Bellek arayüzü ve adres çözme",
+     "file": "lessons/bellek.html",
+     "min": 9,
+     "desc": "Bir bellek yongasının hangi adreslere yanıt vereceğini başlangıç adresinden ve kapasitesinden çıkar."
+    },
+    {
+     "kind": "lesson",
+     "slug": "giris-cikis",
+     "title": "Portlar ve kesmeler",
+     "file": "lessons/giris-cikis.html",
+     "min": 9,
+     "desc": "Lab 07’de saatin bir basamağını göstermek için veriyi seç, porta gönder ve işlemcinin bir olaya nasıl yanıt verdiğini izle."
+    },
+    {
+     "kind": "lesson",
+     "slug": "performans",
+     "title": "Kayan nokta ve işlemci performansı",
+     "file": "lessons/performans.html",
+     "min": 9,
+     "desc": "6,5 sayısını IEEE 754 alanlarına ayır. Ardından bir programın süresini çevrim sayısından hesapla."
+    }
+   ]
+  },
+  {
+   "title": "Final tekrarı",
+   "exam": "final",
+   "items": [
+    {
+     "kind": "note",
+     "file": "resources/notes/microprocessors/07-program-control.md",
+     "title": "Program kontrolü",
+     "topic": "akisi-izleme"
+    },
+    {
+     "kind": "note",
+     "file": "resources/notes/microprocessors/08-memory-interface.md",
+     "title": "Bellek arayüzü",
+     "topic": "bellek"
+    },
+    {
+     "kind": "note",
+     "file": "resources/notes/microprocessors/09-io-interface.md",
+     "title": "Giriş/çıkış",
+     "topic": "giris-cikis"
+    },
+    {
+     "kind": "note",
+     "file": "resources/notes/microprocessors/10-floating-point-numbers.md",
+     "title": "Kayan nokta",
+     "topic": "performans"
+    },
+    {
+     "kind": "note",
+     "file": "resources/notes/microprocessors/notes.md",
+     "title": "Genel notlar",
+     "topic": "veri"
+    },
+    {
+     "kind": "questions",
+     "title": "Aralık 2024 kısa sınavları",
+     "hash": "quizler",
+     "count": 11
+    },
+    {
+     "kind": "questions",
+     "title": "Tüm konulardan alıştırmalar",
+     "hash": "alistirma",
+     "count": 15
+    }
+   ]
+  },
+  {
+   "title": "Ders ve arşiv bilgileri",
+   "items": [
+    {
+     "kind": "note",
+     "title": "Haftalık plan ve değerlendirme",
+     "file": "course-info.md"
+    },
+    {
+     "kind": "file",
+     "title": "Sınav arşivi",
+     "file": "exams/README.md"
+    }
+   ]
+  }
+ ],
+ "resources": [
+  {
+   "group": "Ders",
+   "title": "Üniversite ders formu",
+   "file": "resources/syllabus.pdf"
+  },
+  {
+   "group": "Slaytlar",
+   "title": "00 · Tanıtım ve değerlendirme",
+   "file": "resources/slides/00-course-info.pdf"
+  },
+  {
+   "group": "Slaytlar",
+   "title": "01 · Mikroişlemci ve bilgisayar",
+   "file": "resources/slides/01-introduction-to-the-microprocessor-and-computer-part1.pdf"
+  },
+  {
+   "group": "Slaytlar",
+   "title": "02 · Sayı ve karakter gösterimi",
+   "file": "resources/slides/02-introduction-to-the-microprocessor-and-computer-part2.pdf"
+  },
+  {
+   "group": "Slaytlar",
+   "title": "03 · Mikroişlemci mimarisi",
+   "file": "resources/slides/03-the-microprocessor-and-its-architecture.pdf"
+  },
+  {
+   "group": "Slaytlar",
+   "title": "04 · Adresleme modları",
+   "file": "resources/slides/04-addressing-modes.pdf"
+  },
+  {
+   "group": "Slaytlar",
+   "title": "05 · Veri taşıma",
+   "file": "resources/slides/05-data-movement-instructions.pdf"
+  },
+  {
+   "group": "Slaytlar",
+   "title": "06 · Aritmetik ve mantık",
+   "file": "resources/slides/06-arithmetic-and-logic-instructions.pdf"
+  },
+  {
+   "group": "Slaytlar",
+   "title": "07 · Program kontrolü",
+   "file": "resources/slides/07-program-control-instructions.pdf"
+  },
+  {
+   "group": "Slaytlar",
+   "title": "08 · Bellek arayüzü",
+   "file": "resources/slides/08-memory-interface.pdf"
+  },
+  {
+   "group": "Slaytlar",
+   "title": "09 · Giriş/çıkış",
+   "file": "resources/slides/09-io-interface.pdf"
+  },
+  {
+   "group": "Slaytlar",
+   "title": "10 · Kesmeler",
+   "file": "resources/slides/10-interrupts.pdf"
+  },
+  {
+   "group": "Slaytlar",
+   "title": "11 · Kayan noktalı sayılar",
+   "file": "resources/slides/11-floating-point-numbers.pdf"
+  },
+  {
+   "group": "Slaytlar",
+   "title": "12 · Mikroişlemci performansı",
+   "file": "resources/slides/12-microprocessor-performance.pdf"
+  },
+  {
+   "group": "Kitap ve notlar",
+   "title": "Brey · The Intel Microprocessors",
+   "file": "resources/books/intel-book.pdf"
+  },
+  {
+   "group": "Kitap ve notlar",
+   "title": "Türkçe slayt derlemesi",
+   "file": "resources/slides/microcontroller-hepsi-tr.pdf"
+  },
+  {
+   "group": "Kitap ve notlar",
+   "title": "Özet slaytlar",
+   "file": "resources/slides/microcontroller-kucuk.pdf"
+  },
+  {
+   "group": "Kitap ve notlar",
+   "title": "Toplu slaytlar",
+   "file": "resources/slides/microcontroller-slides.pdf"
+  },
+  {
+   "group": "Kitap ve notlar",
+   "title": "El yazısı notlar · 6 sayfa",
+   "file": "resources/notes/micro-not.pdf"
+  },
+  {
+   "group": "Kitap ve notlar",
+   "title": "El yazısı notlar · 21 sayfa",
+   "file": "resources/notes/micro-notlar.pdf"
+  },
+  {
+   "group": "Kitap ve notlar",
+   "title": "Komut notları",
+   "file": "resources/notes/micro-notlari-compressed.pdf"
+  }
+ ],
+ "assignments": [
+  {
+   "title": "Lab 01 · Bellek aktarımı",
+   "file": "assignments/labs/lab01/microcontroller-lab-01-2024-2025.pdf"
+  },
+  {
+   "title": "Lab 02 · Veri taşıma",
+   "file": "assignments/labs/lab02/lab02.pdf"
+  },
+  {
+   "title": "Lab 03 · EBOB ve faktöriyel",
+   "file": "assignments/labs/lab03/lab3-2024-2025.pdf"
+  },
+  {
+   "title": "Lab 04 · Diziler ve kopyalama",
+   "file": "assignments/labs/lab04/lab04-2024-2025.pdf"
+  },
+  {
+   "title": "Lab 06 · Palindrom",
+   "file": "assignments/labs/lab06/microcontroller-labs-6-second-version.pdf"
+  },
+  {
+   "title": "Lab 07 · Yedi parçalı gösterge",
+   "file": "assignments/labs/lab07/microcontroller-labs-7.pdf"
+  }
+ ]
+}

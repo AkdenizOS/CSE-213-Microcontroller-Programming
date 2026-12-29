@@ -1,0 +1,1081 @@
+{
+  "version": 2,
+  "groups": [
+    {
+      "id": "alistirma",
+      "title": "Alıştırma · CSE 213 slaytları",
+      "exam": "practice",
+      "primary": true
+    },
+    {
+      "id": "quizler",
+      "title": "Quiz 2 ve Quiz 3 · Aralık 2024",
+      "exam": "quiz"
+    },
+    {
+      "id": "derleme",
+      "title": "Tarihsiz soru derlemesi",
+      "note": "DOCX içindeki çalışma soruları. Sınav yılı ve türü belirtilmemiştir."
+    }
+  ],
+  "topics": [
+    {
+      "id": "veri",
+      "lesson": "veri",
+      "title": "Veri yolları ve sayı gösterimi"
+    },
+    {
+      "id": "adresleme",
+      "lesson": "adresleme",
+      "title": "Yazmaçlar ve etkin adres"
+    },
+    {
+      "id": "tasima",
+      "lesson": "tasima",
+      "title": "MOV, LEA ve yığın"
+    },
+    {
+      "id": "aritmetik",
+      "lesson": "aritmetik",
+      "title": "Bayraklar, bölme ve EBOB"
+    },
+    {
+      "id": "akisi-izleme",
+      "lesson": "akisi-izleme",
+      "title": "Dallanma ve döngüler"
+    },
+    {
+      "id": "bellek",
+      "lesson": "bellek",
+      "title": "Bellek arayüzü ve adres çözme"
+    },
+    {
+      "id": "giris-cikis",
+      "lesson": "giris-cikis",
+      "title": "Portlar ve kesmeler"
+    },
+    {
+      "id": "performans",
+      "lesson": "performans",
+      "title": "Kayan nokta ve işlemci performansı"
+    }
+  ],
+  "sources": {
+    "s1": "resources/slides/01-introduction-to-the-microprocessor-and-computer-part1.pdf",
+    "s2": "resources/slides/02-introduction-to-the-microprocessor-and-computer-part2.pdf",
+    "s3": "resources/slides/03-the-microprocessor-and-its-architecture.pdf",
+    "s4": "resources/slides/04-addressing-modes.pdf",
+    "s5": "resources/slides/05-data-movement-instructions.pdf",
+    "s6": "resources/slides/06-arithmetic-and-logic-instructions.pdf",
+    "s7": "resources/slides/07-program-control-instructions.pdf",
+    "s8": "resources/slides/08-memory-interface.pdf",
+    "s9": "resources/slides/09-io-interface.pdf",
+    "s10": "resources/slides/10-interrupts.pdf",
+    "s11": "resources/slides/11-floating-point-numbers.pdf",
+    "s12": "resources/slides/12-microprocessor-performance.pdf"
+  },
+  "papers": [
+    {
+      "id": "quizler-2024",
+      "title": "Quiz 2 ve Quiz 3 · 12 ve 19 Aralık 2024",
+      "exam": "quiz",
+      "file": "exams/archive/quizzes.pdf"
+    },
+    {
+      "id": "derleme-docx",
+      "title": "Microcontroller Soruları · tarihsiz derleme",
+      "exam": "other",
+      "file": "exams/archive/microcontroller-sorular.docx",
+      "note": "Sınav tarihi ve türü doğrulanmamıştır."
+    },
+    {
+      "id": "cikmis-1",
+      "title": "Çıkmış sorular 1",
+      "exam": "other",
+      "file": "exams/archive/microcontroller-cikmis-sorular-1.pdf"
+    },
+    {
+      "id": "cikmis-2",
+      "title": "Çıkmış sorular 2",
+      "exam": "other",
+      "file": "exams/archive/microcontroller-cikmis-sorular-2.pdf"
+    },
+    {
+      "id": "cikmis-3",
+      "title": "Çıkmış sorular 3",
+      "exam": "other",
+      "file": "exams/archive/microcontroller-cikmis-sorular-3.pdf"
+    },
+    {
+      "id": "cikmis-4",
+      "title": "Çıkmış sorular 4",
+      "exam": "other",
+      "file": "exams/archive/microcontroller-cikmis-sorular-4.pdf"
+    },
+    {
+      "id": "slayt-cikmis-1",
+      "title": "Çıkmış sorular 1 · slayt klasöründeki eş kopya",
+      "exam": "other",
+      "file": "exams/archive/slaytlar/microcontroller-cikmis-sorular-1.pdf"
+    },
+    {
+      "id": "slayt-cikmis-2",
+      "title": "Çıkmış sorular 2 · slayt klasöründeki eş kopya",
+      "exam": "other",
+      "file": "exams/archive/slaytlar/microcontroller-cikmis-sorular-2.pdf"
+    },
+    {
+      "id": "slayt-cikmis-3",
+      "title": "Çıkmış sorular 3 · slayt klasöründeki eş kopya",
+      "exam": "other",
+      "file": "exams/archive/slaytlar/microcontroller-cikmis-sorular-3.pdf"
+    },
+    {
+      "id": "final-1-3",
+      "title": "Final fotoğrafı · 1-3",
+      "exam": "final",
+      "file": "exams/archive/micro-final-1-3.jpeg"
+    },
+    {
+      "id": "final-4-9",
+      "title": "Final fotoğrafı · 4-9",
+      "exam": "final",
+      "file": "exams/archive/micro-final-4-9.jpeg"
+    },
+    {
+      "id": "final-10-14",
+      "title": "Final fotoğrafı · 10-14",
+      "exam": "final",
+      "file": "exams/archive/micro-final-10-14.jpeg"
+    },
+    {
+      "id": "final-16-20",
+      "title": "Final fotoğrafı · 16-20",
+      "exam": "final",
+      "file": "exams/archive/micro-final-16-20.jpeg"
+    },
+    {
+      "id": "final-21-25",
+      "title": "Final fotoğrafı · 21-25",
+      "exam": "final",
+      "file": "exams/archive/micro-final-21-25.jpeg"
+    }
+  ],
+  "questions": [
+    {
+      "id": "veri-a1",
+      "group": "alistirma",
+      "type": "mcq",
+      "exam": "practice",
+      "lang": "tr",
+      "topics": [
+        "veri"
+      ],
+      "stem": "ASCII “5” karakterini sayısal 5 yapmak için ne çıkarılır?",
+      "options": [
+        "05H",
+        "30H",
+        "35H"
+      ],
+      "answer": 1,
+      "why": "35H − 30H = 05H.",
+      "label": "Alıştırma",
+      "ref": "Alıştırma · CSE 213 slaytları",
+      "sources": [
+        "s1",
+        "s2"
+      ]
+    },
+    {
+      "id": "veri-a2",
+      "group": "alistirma",
+      "type": "mcq",
+      "exam": "practice",
+      "lang": "tr",
+      "topics": [
+        "veri"
+      ],
+      "stem": "Hangi bayt geçerli paketli BCD içerir?",
+      "options": [
+        "9AH",
+        "F0H",
+        "89H"
+      ],
+      "answer": 2,
+      "why": "8 ve 9 geçerli onluk basamaklardır.",
+      "label": "Alıştırma",
+      "ref": "Alıştırma · CSE 213 slaytları",
+      "sources": [
+        "s1",
+        "s2"
+      ]
+    },
+    {
+      "id": "adresleme-a1",
+      "group": "alistirma",
+      "type": "mcq",
+      "exam": "practice",
+      "lang": "tr",
+      "topics": [
+        "adresleme"
+      ],
+      "stem": "DS=1000H, SS=1100H, BP=0020H. [BP+4] hangi adresi seçer?",
+      "options": [
+        "10024H",
+        "11024H",
+        "11020H"
+      ],
+      "answer": 1,
+      "why": "SS tabanına 24H eklenir.",
+      "label": "Alıştırma",
+      "ref": "Alıştırma · CSE 213 slaytları",
+      "sources": [
+        "s3",
+        "s4"
+      ]
+    },
+    {
+      "id": "adresleme-a2",
+      "group": "alistirma",
+      "type": "mcq",
+      "exam": "practice",
+      "lang": "tr",
+      "topics": [
+        "adresleme"
+      ],
+      "stem": "Hangi ikili 8086 üzerinde geçerli bir etkin adres oluşturur?",
+      "options": [
+        "BX+DI",
+        "BX+BP",
+        "SI+DI"
+      ],
+      "answer": 0,
+      "why": "Bir taban yazmacı ile bir indis yazmacı eşleşir.",
+      "label": "Alıştırma",
+      "ref": "Alıştırma · CSE 213 slaytları",
+      "sources": [
+        "s3",
+        "s4"
+      ]
+    },
+    {
+      "id": "tasima-a1",
+      "group": "alistirma",
+      "type": "mcq",
+      "exam": "practice",
+      "lang": "tr",
+      "topics": [
+        "tasima"
+      ],
+      "stem": "AX=ABCDH iken MOV AL,12H sonrası AX nedir?",
+      "options": [
+        "0012H",
+        "12CDH",
+        "AB12H"
+      ],
+      "answer": 2,
+      "why": "AH korunur, düşük bayt değişir.",
+      "label": "Alıştırma",
+      "ref": "Alıştırma · CSE 213 slaytları",
+      "sources": [
+        "s5"
+      ]
+    },
+    {
+      "id": "tasima-a2",
+      "group": "alistirma",
+      "type": "mcq",
+      "exam": "practice",
+      "lang": "tr",
+      "topics": [
+        "tasima"
+      ],
+      "stem": "Hangi aktarım 8086 için geçerlidir?",
+      "options": [
+        "MOV CX,BL",
+        "MOV AH,BL",
+        "MOV CS,AX"
+      ],
+      "answer": 1,
+      "why": "AH ve BL sekiz bittir. MOV ile CS yüklenemez.",
+      "label": "Alıştırma",
+      "ref": "Alıştırma · CSE 213 slaytları",
+      "sources": [
+        "s5"
+      ]
+    },
+    {
+      "id": "aritmetik-a1",
+      "group": "alistirma",
+      "type": "mcq",
+      "exam": "practice",
+      "lang": "tr",
+      "topics": [
+        "aritmetik"
+      ],
+      "stem": "AX=23 ve BL=5 iken DIV BL sonrası AH kaçtır? (Onluk)",
+      "options": [
+        "3",
+        "4",
+        "5"
+      ],
+      "answer": 0,
+      "why": "Bayt bölmesinde kalan AH içindedir. 23 = 4 × 5 + 3.",
+      "label": "Alıştırma",
+      "ref": "Alıştırma · CSE 213 slaytları",
+      "sources": [
+        "s6"
+      ]
+    },
+    {
+      "id": "aritmetik-a2",
+      "group": "alistirma",
+      "type": "mcq",
+      "exam": "practice",
+      "lang": "tr",
+      "topics": [
+        "aritmetik"
+      ],
+      "stem": "İki eşit değere CMP uygulandığında hangi bayrak 1 olur?",
+      "options": [
+        "CF",
+        "OF",
+        "ZF"
+      ],
+      "answer": 2,
+      "why": "Fark sıfırdır. CMP işlenenleri değiştirmez.",
+      "label": "Alıştırma",
+      "ref": "Alıştırma · CSE 213 slaytları",
+      "sources": [
+        "s6"
+      ]
+    },
+    {
+      "id": "akisi-izleme-a1",
+      "group": "alistirma",
+      "type": "mcq",
+      "exam": "practice",
+      "lang": "tr",
+      "topics": [
+        "akisi-izleme"
+      ],
+      "stem": "CX=0 iken 16 bit LOOP yürütülürse CX ne olur?",
+      "options": [
+        "0",
+        "1",
+        "FFFFH"
+      ],
+      "answer": 2,
+      "why": "Sıfırdan bir çıkarılınca sayaç 16 bitte sarar.",
+      "label": "Alıştırma",
+      "ref": "Alıştırma · CSE 213 slaytları",
+      "sources": [
+        "s7"
+      ]
+    },
+    {
+      "id": "akisi-izleme-a2",
+      "group": "alistirma",
+      "type": "mcq",
+      "exam": "practice",
+      "lang": "tr",
+      "topics": [
+        "akisi-izleme"
+      ],
+      "stem": "Yakın CALL ile çağrılan yordamın RET komutu neyi geri yükler?",
+      "options": [
+        "IP",
+        "CX",
+        "FLAGS"
+      ],
+      "answer": 0,
+      "why": "Yakın çağrı yığına dönüş ofsetini koyar.",
+      "label": "Alıştırma",
+      "ref": "Alıştırma · CSE 213 slaytları",
+      "sources": [
+        "s7"
+      ]
+    },
+    {
+      "id": "bellek-a1",
+      "group": "alistirma",
+      "type": "mcq",
+      "exam": "practice",
+      "lang": "tr",
+      "topics": [
+        "bellek"
+      ],
+      "stem": "A0…A10 ile hücre seçilen bir yongada hangi adres çifti aynı iç ofsete sahiptir?",
+      "options": [
+        "0000H ve 0400H",
+        "0001H ve 0002H",
+        "0001H ve 0801H"
+      ],
+      "answer": 2,
+      "why": "0800H farkı yalnız A11 bitini değiştirir.",
+      "label": "Alıştırma",
+      "ref": "Alıştırma · CSE 213 slaytları",
+      "sources": [
+        "s8"
+      ]
+    },
+    {
+      "id": "giris-cikis-a1",
+      "group": "alistirma",
+      "type": "mcq",
+      "exam": "practice",
+      "lang": "tr",
+      "topics": [
+        "giris-cikis"
+      ],
+      "stem": "INT 21H için vektörün başlangıcı nedir?",
+      "options": [
+        "0084H",
+        "0021H",
+        "0042H"
+      ],
+      "answer": 0,
+      "why": "21H × 4 = 84H.",
+      "label": "Alıştırma",
+      "ref": "Alıştırma · CSE 213 slaytları",
+      "sources": [
+        "s9",
+        "s10"
+      ]
+    },
+    {
+      "id": "giris-cikis-a2",
+      "group": "alistirma",
+      "type": "mcq",
+      "exam": "practice",
+      "lang": "tr",
+      "topics": [
+        "giris-cikis"
+      ],
+      "stem": "DX ile seçilmiş porttan bir bayt nasıl okunur?",
+      "options": [
+        "OUT DX,AL",
+        "IN AL,DX",
+        "MOV AL,DX"
+      ],
+      "answer": 1,
+      "why": "IN komutunun hedefi AL, port yazmacı DX olur.",
+      "label": "Alıştırma",
+      "ref": "Alıştırma · CSE 213 slaytları",
+      "sources": [
+        "s9",
+        "s10"
+      ]
+    },
+    {
+      "id": "performans-a1",
+      "group": "alistirma",
+      "type": "mcq",
+      "exam": "practice",
+      "lang": "tr",
+      "topics": [
+        "performans"
+      ],
+      "stem": "Normal binary32 sayısında üs alanı 130 ise gerçek üs kaçtır?",
+      "options": [
+        "−3",
+        "3",
+        "130"
+      ],
+      "answer": 1,
+      "why": "130 − 127 = 3.",
+      "label": "Alıştırma",
+      "ref": "Alıştırma · CSE 213 slaytları",
+      "sources": [
+        "s11",
+        "s12"
+      ]
+    },
+    {
+      "id": "performans-a2",
+      "group": "alistirma",
+      "type": "mcq",
+      "exam": "practice",
+      "lang": "tr",
+      "topics": [
+        "performans"
+      ],
+      "stem": "CPI=3 ve saat 300 MHz ise iki milyon komut ne kadar sürer?",
+      "options": [
+        "2 ms",
+        "6 ms",
+        "20 ms"
+      ],
+      "answer": 2,
+      "why": "Altı milyon çevrim / 300 milyon çevrim/s = 0,02 s.",
+      "label": "Alıştırma",
+      "ref": "Alıştırma · CSE 213 slaytları",
+      "sources": [
+        "s11",
+        "s12"
+      ]
+    },
+    {
+      "id": "quiz-2-1",
+      "type": "open",
+      "group": "quizler",
+      "topics": [
+        "akisi-izleme"
+      ],
+      "label": "Quiz 2 · 12 Aralık 2024 · Q1",
+      "ref": "Quiz 2 · 12 Aralık 2024 · Q1",
+      "number": "1",
+      "paper": "exams/archive/quizzes.pdf#page=1",
+      "stem": "Write an 8065 assembly code to find the second largest element in an array of integers\nstored in memory. For arithmetic operations use BL for the largest element and DL for\nthe second largest element. The helper labels are provided. (Integer value of 0 marks\nthe end of the array.)",
+      "stemHtml": "<p>Write an 8065 assembly code to find the second largest element in an array of integers<br>stored in memory. For arithmetic operations use BL for the largest element and DL for<br>the second largest element. The helper labels are provided. (Integer value of 0 marks<br>the end of the array.)</p>",
+      "solution": "Kaynakta 8065 yazıyor. Laboratuvar platformu 8086 için pozitif ve farklı elemanlarda BL ve DL’yi sıfırla. Sıfırı görünce dur. Yeni eleman BL’yi aşarsa BL’yi DL’ye, elemanı BL’ye kopyala. Aksi halde DL’yi aşan elemanı DL’ye yaz. Tekrarlanan en büyüklerin nasıl sayılacağı belirtilmemiş.",
+      "exam": "quiz",
+      "lang": "en"
+    },
+    {
+      "id": "quiz-2-2",
+      "type": "open",
+      "group": "quizler",
+      "topics": [
+        "adresleme"
+      ],
+      "label": "Quiz 2 · 12 Aralık 2024 · Q2",
+      "ref": "Quiz 2 · 12 Aralık 2024 · Q2",
+      "number": "2",
+      "paper": "exams/archive/quizzes.pdf#page=1",
+      "stem": "What is the value of AL after the execution of given code?\n  org 100h\n         MOV SI, 5\n         MOV BX,2\n         MOV CX,5\n         MOV AL, Dots[BX][SI]\n ret\n Dots DB        00011000b, 00111100b, 01111000b, 00111100b, 00011000b ;\n           DB       01111110b, 00001001b, 00001001b, 00001001b, 01111110b   ;\n           DB       00111110b, 01000001b, 01000001b, 01000001b, 00100010b   ;\n           DB       01111111b, 01001001b, 01001001b, 01001001b, 00110110b   ;\n           DB       01111111b, 01001001b, 01001001b, 01001001b, 00110110b   ;\n           DB       01111110b, 00001001b, 00001001b, 00001001b, 01111110b   ;\n           DB       01111111b, 00001001b, 00001001b, 00001001b, 01110110b   ;\n           DB       00011000b, 00111100b, 01111000b, 00111100b, 00011000b   ;\nŞıklar: a. 01110110b b. 01001001b c. 00011000b d. 00001001b e. 01001001b",
+      "stemHtml": "<pre style=\"white-space:pre-wrap\"><code>What is the value of AL after the execution of given code?\n  org 100h\n         MOV SI, 5\n         MOV BX,2\n         MOV CX,5\n         MOV AL, Dots[BX][SI]\n ret\n Dots DB        00011000b, 00111100b, 01111000b, 00111100b, 00011000b ;\n           DB       01111110b, 00001001b, 00001001b, 00001001b, 01111110b   ;\n           DB       00111110b, 01000001b, 01000001b, 01000001b, 00100010b   ;\n           DB       01111111b, 01001001b, 01001001b, 01001001b, 00110110b   ;\n           DB       01111111b, 01001001b, 01001001b, 01001001b, 00110110b   ;\n           DB       01111110b, 00001001b, 00001001b, 00001001b, 01111110b   ;\n           DB       01111111b, 00001001b, 00001001b, 00001001b, 01110110b   ;\n           DB       00011000b, 00111100b, 01111000b, 00111100b, 00011000b   ;\nŞıklar: a. 01110110b b. 01001001b c. 00011000b d. 00001001b e. 01001001b</code></pre>",
+      "solution": "D · 00001001b. BX + SI = 7, yani ikinci satırın üçüncü baytı. B ve E kaynakta aynıdır.",
+      "exam": "quiz",
+      "lang": "en"
+    },
+    {
+      "id": "quiz-2-3",
+      "type": "open",
+      "group": "quizler",
+      "topics": [
+        "akisi-izleme"
+      ],
+      "label": "Quiz 2 · 12 Aralık 2024 · Q3",
+      "ref": "Quiz 2 · 12 Aralık 2024 · Q3",
+      "number": "3",
+      "paper": "exams/archive/quizzes.pdf#page=2",
+      "stem": "In the given assembly code, what is the final value of BX register in decimal?\n  org 100h\n mov bx, 0\n mov cx, 5\n k2:\n add bx, 1\n mov si,cx\n mov cx, 6\n k3:\n add bx, 1\n loop k3\n mov cx,si\n loop k2\n ret\nŞıklar: a. 60 b. 30 c. 11 d. 35 e. 40",
+      "stemHtml": "<pre style=\"white-space:pre-wrap\"><code>In the given assembly code, what is the final value of BX register in decimal?\n  org 100h\n mov bx, 0\n mov cx, 5\n k2:\n add bx, 1\n mov si,cx\n mov cx, 6\n k3:\n add bx, 1\n loop k3\n mov cx,si\n loop k2\n ret\nŞıklar: a. 60 b. 30 c. 11 d. 35 e. 40</code></pre>",
+      "solution": "D · 35. Her dış turda bir, iç döngüde altı artış olur. SI dış sayacı korur. 5 × 7 = 35.",
+      "exam": "quiz",
+      "lang": "en"
+    },
+    {
+      "id": "quiz-2-4",
+      "type": "open",
+      "group": "quizler",
+      "topics": [
+        "aritmetik"
+      ],
+      "label": "Quiz 2 · 12 Aralık 2024 · Q4",
+      "ref": "Quiz 2 · 12 Aralık 2024 · Q4",
+      "number": "4",
+      "paper": "exams/archive/quizzes.pdf#page=2",
+      "stem": "We want to check if a number is even and store the result in \"iseven\" variable. Is there\nany problem with the given code? If so pick your appropriate solution.\n   org 100h\n  mov bl,2\n  mov ax, number\n  div bl\n  cmp ah,0\n  je even\n  ret\n  even:\n  mov bl,1h\n  mov iseven,bl\n  ret\n  number dw 24h\n  iseven db 0\nŞıklar: a. bl should be bx b. It works as it is. c. There is no need for two ret\ninstructions d. cmp ah,0 should be changed with cmp dx,0 e. Number should be db",
+      "stemHtml": "<pre style=\"white-space:pre-wrap\"><code>We want to check if a number is even and store the result in &quot;iseven&quot; variable. Is there\nany problem with the given code? If so pick your appropriate solution.\n   org 100h\n  mov bl,2\n  mov ax, number\n  div bl\n  cmp ah,0\n  je even\n  ret\n  even:\n  mov bl,1h\n  mov iseven,bl\n  ret\n  number dw 24h\n  iseven db 0\nŞıklar: a. bl should be bx b. It works as it is. c. There is no need for two ret\ninstructions d. cmp ah,0 should be changed with cmp dx,0 e. Number should be db</code></pre>",
+      "solution": "B · Verilen 24H için çalışır. DIV BL sonucu kalan AH içindedir. Bölüm AL’ye sığmalıdır.",
+      "exam": "quiz",
+      "lang": "en"
+    },
+    {
+      "id": "quiz-2-5",
+      "type": "open",
+      "group": "quizler",
+      "topics": [
+        "adresleme"
+      ],
+      "label": "Quiz 2 · 12 Aralık 2024 · Q5",
+      "ref": "Quiz 2 · 12 Aralık 2024 · Q5",
+      "number": "5",
+      "paper": "exams/archive/quizzes.pdf#page=3",
+      "stem": "Considering the code below what would be the final state of vec3 in decimal?\n   org 100h\n  jmp start\n  vec1 db 1, 2, 5, 6\n  vec2 db 3, 5, 6, 1\n  vec3 db 0, 0, 0, 0\n  start:\n  lea si, vec1\n  lea bx, vec2\n  lea di, vec3\n  mov cx, 4\n  mov ah,0\n  sum:\n      mov al, [si+1]\n      add al, [bx+2]\n      add [di+3], al\n      inc ah\n      loop sum\n  ret\nŞıklar: a. 7, 10, 14, 11 b. 0, 0, 0, 32 c. 4, 7, 11, 7 d. 0, 0, 8, 0 e. 0, 0, 32, 0",
+      "stemHtml": "<pre style=\"white-space:pre-wrap\"><code>Considering the code below what would be the final state of vec3 in decimal?\n   org 100h\n  jmp start\n  vec1 db 1, 2, 5, 6\n  vec2 db 3, 5, 6, 1\n  vec3 db 0, 0, 0, 0\n  start:\n  lea si, vec1\n  lea bx, vec2\n  lea di, vec3\n  mov cx, 4\n  mov ah,0\n  sum:\n      mov al, [si+1]\n      add al, [bx+2]\n      add [di+3], al\n      inc ah\n      loop sum\n  ret\nŞıklar: a. 7, 10, 14, 11 b. 0, 0, 0, 32 c. 4, 7, 11, 7 d. 0, 0, 8, 0 e. 0, 0, 32, 0</code></pre>",
+      "solution": "B · 0, 0, 0, 32. İşaretçiler sabit kaldığından son hücreye dört kez 2 + 6 eklenir.",
+      "exam": "quiz",
+      "lang": "en"
+    },
+    {
+      "id": "quiz-3-1",
+      "type": "open",
+      "group": "quizler",
+      "topics": [
+        "giris-cikis"
+      ],
+      "label": "Quiz 3 · 19 Aralık 2024 · Q1",
+      "ref": "Quiz 3 · 19 Aralık 2024 · Q1",
+      "number": "1",
+      "paper": "exams/archive/quizzes.pdf#page=4",
+      "stem": "Assume that RESULT and NUMBERS variables are correct. We are having trouble\ndisplaying the correct number. What operation would you add to ------ ?\n  DISPLAY_RESULT:\n     MOV AH,0\n     MOV AL,RESULT\n     DIV BL\n     ---------\n     MOV SI, AX\n     MOV AL, NUMBERS[SI]\n     MOV DX, 2036H\n     OUT DX, AL\nŞıklar: a. MOV DX,2030H b. INC SI c. MOV BL,AL d. XOR AH,AH e. MOV AL,0",
+      "stemHtml": "<pre style=\"white-space:pre-wrap\"><code>Assume that RESULT and NUMBERS variables are correct. We are having trouble\ndisplaying the correct number. What operation would you add to ------ ?\n  DISPLAY_RESULT:\n     MOV AH,0\n     MOV AL,RESULT\n     DIV BL\n     ---------\n     MOV SI, AX\n     MOV AL, NUMBERS[SI]\n     MOV DX, 2036H\n     OUT DX, AL\nŞıklar: a. MOV DX,2030H b. INC SI c. MOV BL,AL d. XOR AH,AH e. MOV AL,0</code></pre>",
+      "solution": "D · XOR AH,AH. Bölüm AL’dedir. SI’ya kopyalarken üst baytta kalan olmamalı.",
+      "exam": "quiz",
+      "lang": "en"
+    },
+    {
+      "id": "quiz-3-2",
+      "type": "open",
+      "group": "quizler",
+      "topics": [
+        "akisi-izleme"
+      ],
+      "label": "Quiz 3 · 19 Aralık 2024 · Q2",
+      "ref": "Quiz 3 · 19 Aralık 2024 · Q2",
+      "number": "2",
+      "paper": "exams/archive/quizzes.pdf#page=4",
+      "stem": "What is the value of AX after running the following program, given that the array\nnumbers contains {10, 25, 18, 42, 30, 5} ?\n  org 100h\n mov cx, 6\n lea si, numbers\n mov ax, [si]\n add si, 2\n dec cx\n find:\n     mov bx, [si]\n     cmp ax, bx\n     jl update_ax\n     jmp skip_update\n update_ax:\n     mov ax, bx\n skip_update:\n     add si, 2\n     loop find\n ret\n numbers dw 10, 25, 18, 42, 30, 5\nŞıklar: a. 5 b. 25 c. 42 d. 10 e. 18",
+      "stemHtml": "<pre style=\"white-space:pre-wrap\"><code>What is the value of AX after running the following program, given that the array\nnumbers contains {10, 25, 18, 42, 30, 5} ?\n  org 100h\n mov cx, 6\n lea si, numbers\n mov ax, [si]\n add si, 2\n dec cx\n find:\n     mov bx, [si]\n     cmp ax, bx\n     jl update_ax\n     jmp skip_update\n update_ax:\n     mov ax, bx\n skip_update:\n     add si, 2\n     loop find\n ret\n numbers dw 10, 25, 18, 42, 30, 5\nŞıklar: a. 5 b. 25 c. 42 d. 10 e. 18</code></pre>",
+      "solution": "C · 42. AX başta 10, sonra 25 ve 42 olur. Son iki değer daha küçüktür.",
+      "exam": "quiz",
+      "lang": "en"
+    },
+    {
+      "id": "quiz-3-3",
+      "type": "open",
+      "group": "quizler",
+      "topics": [
+        "aritmetik"
+      ],
+      "label": "Quiz 3 · 19 Aralık 2024 · Q3",
+      "ref": "Quiz 3 · 19 Aralık 2024 · Q3",
+      "number": "3",
+      "paper": "exams/archive/quizzes.pdf#page=5",
+      "stem": "What is the final value of AX?\n  org 100h\n LEA SI, array\n MOV AX, 0\n MOV CX,5\n SUM_LOOP:\n     MOV BX, [SI]\n     CMP BX, 0\n     JE END_LOOP\n     MOV DX, 0\n     DIV BX, 5\n     CMP DX, 0\n     JNZ SKIP\n     ADD AX, BX\n SKIP:\n     INC SI\n     JMP SUM_LOOP\n END_LOOP:\n ret\n array dw 12, 15, 25, 32, 44, 10, 0\nŞıklar: a. 128 b. 40 c. 15 d. 50 e. register overflow",
+      "stemHtml": "<pre style=\"white-space:pre-wrap\"><code>What is the final value of AX?\n  org 100h\n LEA SI, array\n MOV AX, 0\n MOV CX,5\n SUM_LOOP:\n     MOV BX, [SI]\n     CMP BX, 0\n     JE END_LOOP\n     MOV DX, 0\n     DIV BX, 5\n     CMP DX, 0\n     JNZ SKIP\n     ADD AX, BX\n SKIP:\n     INC SI\n     JMP SUM_LOOP\n END_LOOP:\n ret\n array dw 12, 15, 25, 32, 44, 10, 0\nŞıklar: a. 128 b. 40 c. 15 d. 50 e. register overflow</code></pre>",
+      "solution": "Kaynak E (register overflow) diyor. 8086’da DIV BX, 5 geçersizdir. Bu haliyle program derlenmez ve AX sonucu yoktur. DW elemanları arasında da iki bayt ilerlemek gerekir.",
+      "exam": "quiz",
+      "lang": "en"
+    },
+    {
+      "id": "quiz-3-4",
+      "type": "open",
+      "group": "quizler",
+      "topics": [
+        "akisi-izleme"
+      ],
+      "label": "Quiz 3 · 19 Aralık 2024 · Q4",
+      "ref": "Quiz 3 · 19 Aralık 2024 · Q4",
+      "number": "4",
+      "paper": "exams/archive/quizzes.pdf#page=5",
+      "stem": "What does the memory zero terminated array contain after running the following\nprogram, if the input array is {1, 2, 3, 4, 5, 6, 0} ?\n   org 100h\n  lea si, array\n  lea di, array\n  find_length:\n      mov al,[di]\n      cmp al, 0\n      je reverse_loop\n      inc di\n      jmp find_length\n  reverse_loop:\n      cmp si, di\n      jge end_reverse\n      mov al, [si]\n      xchg al, [di]\n      mov [si], al\n      add si, 1\n      sub di, 1\n      jmp reverse_loop\n  end_reverse:\n  ret\n  array db 1, 2, 3, 4, 5, 6, 0\nŞıklar: a. 0, 1, 2, 3, 4, 5 b. 1, 2, 3, 4, 5, 6 c. 0, 6, 5, 4, 3, 2 d. 2, 3, 4, 5, 6, 0 e. 6, 5, 4, 3, 2, 1",
+      "stemHtml": "<pre style=\"white-space:pre-wrap\"><code>What does the memory zero terminated array contain after running the following\nprogram, if the input array is {1, 2, 3, 4, 5, 6, 0} ?\n   org 100h\n  lea si, array\n  lea di, array\n  find_length:\n      mov al,[di]\n      cmp al, 0\n      je reverse_loop\n      inc di\n      jmp find_length\n  reverse_loop:\n      cmp si, di\n      jge end_reverse\n      mov al, [si]\n      xchg al, [di]\n      mov [si], al\n      add si, 1\n      sub di, 1\n      jmp reverse_loop\n  end_reverse:\n  ret\n  array db 1, 2, 3, 4, 5, 6, 0\nŞıklar: a. 0, 1, 2, 3, 4, 5 b. 1, 2, 3, 4, 5, 6 c. 0, 6, 5, 4, 3, 2 d. 2, 3, 4, 5, 6, 0 e. 6, 5, 4, 3, 2, 1</code></pre>",
+      "solution": "C seçeneği ilk altı hücreyi verir. DI sonlandırıcıdayken takas başladığı için yedi baytın tamamı 0, 6, 5, 4, 3, 2, 1 olur. Sıfırla sonlanan mantıksal dizi boştur.",
+      "exam": "quiz",
+      "lang": "en"
+    },
+    {
+      "id": "quiz-3-5",
+      "type": "open",
+      "group": "quizler",
+      "topics": [
+        "akisi-izleme"
+      ],
+      "label": "Quiz 3 · 19 Aralık 2024 · Q5",
+      "ref": "Quiz 3 · 19 Aralık 2024 · Q5",
+      "number": "5",
+      "paper": "exams/archive/quizzes.pdf#page=6",
+      "stem": "Is there anything wrong with the code for achieving the task? If so how would you fix\nit?\norg 100h\n  lea si, array\n  lea di, array\n  find_length:\n      mov al,[di]\n      cmp al, 0\n      je reverse_loop\n      inc di\n      jmp find_length\n  reverse_loop:\n      cmp si, di\n      jge end_reverse\n      mov al, [si]\n      xchg al, [di]\n      mov [si], al\n      add si, 1\n      sub di, 1\n      jmp reverse_loop\n  end_reverse:\n  ret\n  array db 1, 2, 3, 4, 5, 6, 0\nŞıklar: a. we need to change ( xchg al, [di] to xchg [si], [di] ) b. We need to\nchange ( add si,1 to add si,2 ) and ( dec di ,1 to add di,2 ) c. It works as\nintended d. We must add a new label with dec di before the reverse_loop and\nchange      je    reverse_loop        accordingly. e. change            jge     end_reverse        with       jg\nend_reverse",
+      "stemHtml": "<pre style=\"white-space:pre-wrap\"><code>Is there anything wrong with the code for achieving the task? If so how would you fix\nit?\norg 100h\n  lea si, array\n  lea di, array\n  find_length:\n      mov al,[di]\n      cmp al, 0\n      je reverse_loop\n      inc di\n      jmp find_length\n  reverse_loop:\n      cmp si, di\n      jge end_reverse\n      mov al, [si]\n      xchg al, [di]\n      mov [si], al\n      add si, 1\n      sub di, 1\n      jmp reverse_loop\n  end_reverse:\n  ret\n  array db 1, 2, 3, 4, 5, 6, 0\nŞıklar: a. we need to change ( xchg al, [di] to xchg [si], [di] ) b. We need to\nchange ( add si,1 to add si,2 ) and ( dec di ,1 to add di,2 ) c. It works as\nintended d. We must add a new label with dec di before the reverse_loop and\nchange      je    reverse_loop        accordingly. e. change            jge     end_reverse        with       jg\nend_reverse</code></pre>",
+      "solution": "D · Sıfır bulunduğunda ayrı bir etikette DI bir kez azaltılmalı. Sonra ters çevirme döngüsüne girilir.",
+      "exam": "quiz",
+      "lang": "en"
+    },
+    {
+      "id": "quiz-3-6",
+      "type": "open",
+      "group": "quizler",
+      "topics": [
+        "aritmetik"
+      ],
+      "label": "Quiz 3 · 19 Aralık 2024 · Q6",
+      "ref": "Quiz 3 · 19 Aralık 2024 · Q6",
+      "number": "6",
+      "paper": "exams/archive/quizzes.pdf#page=6",
+      "stem": "What is the value of AX after running the following code snippet, assuming the array\nnums contains {1, 2, 3, 4, 5, 6, 7} ?\n  org 100h\n mov cx, 7\n lea si, nums\n xor ax, ax\n sum_odd:\n     mov bx, [si]\n     test bx, 1\n     jz skip_add\n     add ax, bx\n skip_add:\n     add si, 2\n     loop sum_odd\n ret\n nums dw 1, 2, 3, 4, 5, 6, 7\nŞıklar: a. 28 b. 12 c. 18 d. 16 e. 10",
+      "stemHtml": "<pre style=\"white-space:pre-wrap\"><code>What is the value of AX after running the following code snippet, assuming the array\nnums contains {1, 2, 3, 4, 5, 6, 7} ?\n  org 100h\n mov cx, 7\n lea si, nums\n xor ax, ax\n sum_odd:\n     mov bx, [si]\n     test bx, 1\n     jz skip_add\n     add ax, bx\n skip_add:\n     add si, 2\n     loop sum_odd\n ret\n nums dw 1, 2, 3, 4, 5, 6, 7\nŞıklar: a. 28 b. 12 c. 18 d. 16 e. 10</code></pre>",
+      "solution": "D · 16. TEST BX,1 sonucunda ZF=1 olan çift sayılar atlanır. 1 + 3 + 5 + 7 = 16.",
+      "exam": "quiz",
+      "lang": "en"
+    },
+    {
+      "id": "doc-1",
+      "type": "open",
+      "group": "derleme",
+      "topics": [
+        "veri"
+      ],
+      "label": "Microcontroller Soruları · DOCX · 1",
+      "ref": "Microcontroller Soruları · DOCX · 1",
+      "number": "1",
+      "paper": "exams/archive/microcontroller-sorular.docx",
+      "stem": "Micro işlemcinin içerisinde verinin taşınmasından (Data transmission) sorumlu kimdir?",
+      "stemHtml": "<p>Micro işlemcinin içerisinde verinin taşınmasından (Data transmission) sorumlu kimdir?</p>",
+      "solution": "Bus Interface Unit (BIU) veri aktarımını yürütür."
+    },
+    {
+      "id": "doc-2",
+      "type": "open",
+      "group": "derleme",
+      "topics": [
+        "veri"
+      ],
+      "label": "Microcontroller Soruları · DOCX · 2",
+      "ref": "Microcontroller Soruları · DOCX · 2",
+      "number": "2",
+      "paper": "exams/archive/microcontroller-sorular.docx",
+      "stem": "Verinin işlenmesinden sorumlu kimdir?",
+      "stemHtml": "<p>Verinin işlenmesinden sorumlu kimdir?</p>",
+      "solution": "Execution Unit (EU) komutları işler."
+    },
+    {
+      "id": "doc-3",
+      "type": "open",
+      "group": "derleme",
+      "topics": [
+        "aritmetik"
+      ],
+      "label": "Microcontroller Soruları · DOCX · 3",
+      "ref": "Microcontroller Soruları · DOCX · 3",
+      "number": "3",
+      "paper": "exams/archive/microcontroller-sorular.docx",
+      "stem": "Which of the following flags is set when there is an unsigned overflow?\n -Z(Zero) -C(Carry) -S(Sign) -D(Direction) -O(Overflow)",
+      "stemHtml": "<p>Which of the following flags is set when there is an unsigned overflow?<br> -Z(Zero) -C(Carry) -S(Sign) -D(Direction) -O(Overflow)</p>",
+      "solution": "C (Carry). İşaretsiz taşmayı CF gösterir."
+    },
+    {
+      "id": "doc-4",
+      "type": "open",
+      "group": "derleme",
+      "topics": [
+        "tasima"
+      ],
+      "label": "Microcontroller Soruları · DOCX · 4",
+      "ref": "Microcontroller Soruları · DOCX · 4",
+      "number": "4",
+      "paper": "exams/archive/microcontroller-sorular.docx",
+      "stem": "Which of the following instructions has something wrong?\n -1.mov CX,BL\n -2.mov BL,CX\n -3.mov AH,AL\n -4.mov CS,CX\n -5.mov CX,CS",
+      "stemHtml": "<p>Which of the following instructions has something wrong?<br> -1.mov CX,BL<br> -2.mov BL,CX<br> -3.mov AH,AL<br> -4.mov CS,CX<br> -5.mov CX,CS</p>",
+      "solution": "1, 2 ve 4. İlk ikisinde genişlikler farklıdır. MOV ile CS yüklenemez."
+    },
+    {
+      "id": "doc-5",
+      "type": "open",
+      "group": "derleme",
+      "topics": [
+        "tasima"
+      ],
+      "label": "Microcontroller Soruları · DOCX · 5",
+      "ref": "Microcontroller Soruları · DOCX · 5",
+      "number": "5",
+      "paper": "exams/archive/microcontroller-sorular.docx",
+      "stem": "Assume that SP (Stack Pointer) = 100H SS (Stack Segment) = 200H. If push BX instruction is executed BH is copied into _________ linear address.",
+      "stemHtml": "<p>Assume that SP (Stack Pointer) = 100H SS (Stack Segment) = 200H. If push BX instruction is executed BH is copied into _________ linear address.</p>",
+      "solution": "20FFH. Önce SP=00FEH olur. BL 20FEH, BH 20FFH adresine gider. Belgedeki BL adresi hatalıdır."
+    },
+    {
+      "id": "doc-5-1",
+      "type": "open",
+      "group": "derleme",
+      "topics": [
+        "tasima"
+      ],
+      "label": "Microcontroller Soruları · DOCX · 5.1",
+      "ref": "Microcontroller Soruları · DOCX · 5.1",
+      "number": "5.1",
+      "paper": "exams/archive/microcontroller-sorular.docx",
+      "stem": "SP = 100H, SS = 200H. Push BX işlemini yaptıktan sonra SP’nin değeri nedir?",
+      "stemHtml": "<p>SP = 100H, SS = 200H. Push BX işlemini yaptıktan sonra SP’nin değeri nedir?</p>",
+      "solution": "00FEH. 0100H − 2 = 00FEH. SP yığının tepesini gösterir."
+    },
+    {
+      "id": "doc-6",
+      "type": "open",
+      "group": "derleme",
+      "topics": [
+        "veri"
+      ],
+      "label": "Microcontroller Soruları · DOCX · 6",
+      "ref": "Microcontroller Soruları · DOCX · 6",
+      "number": "6",
+      "paper": "exams/archive/microcontroller-sorular.docx",
+      "stem": "Using little-endian format 4321H is to be stored in an 8 bit memory starting at 200H. What is the content of memory address 201H after storing?",
+      "stemHtml": "<p>Using little-endian format 4321H is to be stored in an 8 bit memory starting at 200H. What is the content of memory address 201H after storing?</p>",
+      "solution": "43H. Düşük bayt 21H, 200H adresindedir."
+    },
+    {
+      "id": "doc-7",
+      "type": "open",
+      "group": "derleme",
+      "topics": [
+        "veri"
+      ],
+      "label": "Microcontroller Soruları · DOCX · 7",
+      "ref": "Microcontroller Soruları · DOCX · 7",
+      "number": "7",
+      "paper": "exams/archive/microcontroller-sorular.docx",
+      "stem": "1001 0110 0011 BCD to decimal?",
+      "stemHtml": "<p>1001 0110 0011 BCD to decimal?</p>",
+      "solution": "963. Dörtlüler sırayla 9, 6 ve 3 verir."
+    },
+    {
+      "id": "doc-8",
+      "type": "open",
+      "group": "derleme",
+      "topics": [
+        "adresleme"
+      ],
+      "label": "Microcontroller Soruları · DOCX · 8",
+      "ref": "Microcontroller Soruları · DOCX · 8",
+      "number": "8",
+      "paper": "exams/archive/microcontroller-sorular.docx",
+      "stem": "Which register holds the offset address of the next instruction to be executed?",
+      "stemHtml": "<p>Which register holds the offset address of the next instruction to be executed?</p>",
+      "solution": "Instruction Pointer (IP)."
+    },
+    {
+      "id": "doc-9",
+      "type": "open",
+      "group": "derleme",
+      "topics": [
+        "giris-cikis"
+      ],
+      "label": "Microcontroller Soruları · DOCX · 9",
+      "ref": "Microcontroller Soruları · DOCX · 9",
+      "number": "9",
+      "paper": "exams/archive/microcontroller-sorular.docx",
+      "stem": "Which register is used to define 16-bit port numbers in I/O instructions?",
+      "stemHtml": "<p>Which register is used to define 16-bit port numbers in I/O instructions?</p>",
+      "solution": "DX, 16 bitlik port adresini tutar."
+    },
+    {
+      "id": "doc-10",
+      "type": "open",
+      "group": "derleme",
+      "topics": [
+        "adresleme"
+      ],
+      "label": "Microcontroller Soruları · DOCX · 10",
+      "ref": "Microcontroller Soruları · DOCX · 10",
+      "number": "10",
+      "paper": "exams/archive/microcontroller-sorular.docx",
+      "stem": "Assume that CS = 1000H, DS = 2000H, SS = 3000H and IP = 2000H then what is the linear address of the next instruction to be executed by the microprocessor?",
+      "stemHtml": "<p>Assume that CS = 1000H, DS = 2000H, SS = 3000H and IP = 2000H then what is the linear address of the next instruction to be executed by the microprocessor?</p>",
+      "solution": "12000H. CS × 10H + IP = 10000H + 2000H."
+    },
+    {
+      "id": "doc-11",
+      "type": "open",
+      "group": "derleme",
+      "topics": [
+        "tasima"
+      ],
+      "label": "Microcontroller Soruları · DOCX · 11",
+      "ref": "Microcontroller Soruları · DOCX · 11",
+      "number": "11",
+      "paper": "exams/archive/microcontroller-sorular.docx",
+      "stem": "Which of the following segment register cannot be retrieved from the stack?\n -1.BS -2.ES -3.CS -4.SS",
+      "stemHtml": "<p>Which of the following segment register cannot be retrieved from the stack?<br> -1.BS -2.ES -3.CS -4.SS</p>",
+      "solution": "CS doğrudan POP ile yüklenemez. Kaynaktaki BS geçerli bir 8086 segment yazmacı değildir."
+    },
+    {
+      "id": "doc-12",
+      "type": "open",
+      "group": "derleme",
+      "topics": [
+        "adresleme"
+      ],
+      "label": "Microcontroller Soruları · DOCX · 12",
+      "ref": "Microcontroller Soruları · DOCX · 12",
+      "number": "12",
+      "paper": "exams/archive/microcontroller-sorular.docx",
+      "stem": "Suppose that CS = 1200H, DS = 1300H, SS = 1400H, BP = 1500H and SI = 100H. Which memory address is accessed by MOV AL,[BP + SI – 200H]?",
+      "stemHtml": "<p>Suppose that CS = 1200H, DS = 1300H, SS = 1400H, BP = 1500H and SI = 100H. Which memory address is accessed by MOV AL,[BP + SI – 200H]?</p>",
+      "solution": "15400H. BP nedeniyle SS seçilir. 14000H + 1500H + 100H − 200H = 15400H. Derlemedeki 14400H sonucu DS kullanıyor."
+    },
+    {
+      "id": "doc-13",
+      "type": "open",
+      "group": "derleme",
+      "topics": [
+        "aritmetik"
+      ],
+      "label": "Microcontroller Soruları · DOCX · 13",
+      "ref": "Microcontroller Soruları · DOCX · 13",
+      "number": "13",
+      "paper": "exams/archive/microcontroller-sorular.docx",
+      "stem": "Zero flag is set to _____ if the result of a subtraction is zero and if ____ otherways.",
+      "stemHtml": "<p>Zero flag is set to _____ if the result of a subtraction is zero and if ____ otherways.</p>",
+      "solution": "1 ve 0. Sıfır sonuç ZF’yi kurar."
+    },
+    {
+      "id": "doc-14",
+      "type": "open",
+      "group": "derleme",
+      "topics": [
+        "veri"
+      ],
+      "label": "Microcontroller Soruları · DOCX · 14",
+      "ref": "Microcontroller Soruları · DOCX · 14",
+      "number": "14",
+      "paper": "exams/archive/microcontroller-sorular.docx",
+      "stem": "ASCII equivalent of a BCD code can be obtained by appending 011 to the left of the BCD code. Base on this information what is the ASCII code of 7 in hexadecimal?",
+      "stemHtml": "<p>ASCII equivalent of a BCD code can be obtained by appending 011 to the left of the BCD code. Base on this information what is the ASCII code of 7 in hexadecimal?</p>",
+      "solution": "37H. 30H + 7 = 37H."
+    },
+    {
+      "id": "doc-15",
+      "type": "open",
+      "group": "derleme",
+      "topics": [
+        "veri"
+      ],
+      "label": "Microcontroller Soruları · DOCX · 15",
+      "ref": "Microcontroller Soruları · DOCX · 15",
+      "number": "15",
+      "paper": "exams/archive/microcontroller-sorular.docx",
+      "stem": "Which BUS transfers the addres information among microprocessor, I/O devices and memoru?",
+      "stemHtml": "<p>Which BUS transfers the addres information among microprocessor, I/O devices and memoru?</p>",
+      "solution": "Address bus (adres yolu)."
+    },
+    {
+      "id": "doc-16",
+      "type": "open",
+      "group": "derleme",
+      "topics": [
+        "veri"
+      ],
+      "label": "Microcontroller Soruları · DOCX · 16",
+      "ref": "Microcontroller Soruları · DOCX · 16",
+      "number": "16",
+      "paper": "exams/archive/microcontroller-sorular.docx",
+      "stem": "0,0390625 ondalık sistemdeki bu sayının hekzadesimal eşiti nedir?",
+      "stemHtml": "<p>0,0390625 ondalık sistemdeki bu sayının hekzadesimal eşiti nedir?</p>",
+      "solution": "0,0AH. Kesri 16 ile iki kez çarpınca sırasıyla 0 ve 10 (A) basamakları çıkar."
+    },
+    {
+      "id": "doc-17",
+      "type": "open",
+      "group": "derleme",
+      "topics": [
+        "veri"
+      ],
+      "label": "Microcontroller Soruları · DOCX · 17",
+      "ref": "Microcontroller Soruları · DOCX · 17",
+      "number": "17",
+      "paper": "exams/archive/microcontroller-sorular.docx",
+      "stem": "_____ language is constructed using 1’s and 0’s.",
+      "stemHtml": "<p>_____ language is constructed using 1’s and 0’s.</p>",
+      "solution": "Machine language (makine dili)."
+    },
+    {
+      "id": "doc-18",
+      "type": "open",
+      "group": "derleme",
+      "topics": [
+        "bellek"
+      ],
+      "label": "Microcontroller Soruları · DOCX · 18",
+      "ref": "Microcontroller Soruları · DOCX · 18",
+      "number": "18",
+      "paper": "exams/archive/microcontroller-sorular.docx",
+      "stem": "2KB contains ____ bits.",
+      "stemHtml": "<p>2KB contains ____ bits.</p>",
+      "solution": "16.384 bit. Burada KB, 1024 bayt kabul edilmiştir."
+    },
+    {
+      "id": "doc-19",
+      "type": "open",
+      "group": "derleme",
+      "topics": [
+        "giris-cikis"
+      ],
+      "label": "Microcontroller Soruları · DOCX · 19",
+      "ref": "Microcontroller Soruları · DOCX · 19",
+      "number": "19",
+      "paper": "exams/archive/microcontroller-sorular.docx",
+      "stem": "Which of the followings are input devices?\n -1.Keyboard -2.Printer -3.Scanner -4.Mouse",
+      "stemHtml": "<p>Which of the followings are input devices?<br> -1.Keyboard -2.Printer -3.Scanner -4.Mouse</p>",
+      "solution": "1, 3, 4. Klavye, tarayıcı ve fare giriş aygıtlarıdır."
+    },
+    {
+      "id": "doc-20",
+      "type": "open",
+      "group": "derleme",
+      "topics": [
+        "veri"
+      ],
+      "label": "Microcontroller Soruları · DOCX · 20",
+      "ref": "Microcontroller Soruları · DOCX · 20",
+      "number": "20",
+      "paper": "exams/archive/microcontroller-sorular.docx",
+      "stem": "What is the first microprocessor?",
+      "stemHtml": "<p>What is the first microprocessor?</p>",
+      "solution": "Derlemedeki yanıt Intel 4004."
+    },
+    {
+      "id": "doc-21",
+      "type": "open",
+      "group": "derleme",
+      "topics": [
+        "veri"
+      ],
+      "label": "Microcontroller Soruları · DOCX · 21",
+      "ref": "Microcontroller Soruları · DOCX · 21",
+      "number": "21",
+      "paper": "exams/archive/microcontroller-sorular.docx",
+      "stem": "What is the first calculator?",
+      "stemHtml": "<p>What is the first calculator?</p>",
+      "solution": "Derlemedeki yanıt abaküs (abacus)."
+    },
+    {
+      "id": "doc-22",
+      "type": "open",
+      "group": "derleme",
+      "topics": [
+        "veri"
+      ],
+      "label": "Microcontroller Soruları · DOCX · 22",
+      "ref": "Microcontroller Soruları · DOCX · 22",
+      "number": "22",
+      "paper": "exams/archive/microcontroller-sorular.docx",
+      "stem": "What is the first mechanical calculator?",
+      "stemHtml": "<p>What is the first mechanical calculator?</p>",
+      "solution": "Belge abaküs yanıtını veriyor. Mekanik hesap makinesi teriminin kapsamı belirtilmediği için bu tarihsel öncelik iddiası doğrulanmış sayılmamalı."
+    },
+    {
+      "id": "doc-23",
+      "type": "open",
+      "group": "derleme",
+      "topics": [
+        "veri"
+      ],
+      "label": "Microcontroller Soruları · DOCX · 23",
+      "ref": "Microcontroller Soruları · DOCX · 23",
+      "number": "23",
+      "paper": "exams/archive/microcontroller-sorular.docx",
+      "stem": "Which field of an instruction specifies the operation to be performed?\n -R/M -MOD -Direction -REG -Opcode",
+      "stemHtml": "<p>Which field of an instruction specifies the operation to be performed?<br> -R/M -MOD -Direction -REG -Opcode</p>",
+      "solution": "Opcode, uygulanacak işlemi kodlar."
+    },
+    {
+      "id": "doc-24",
+      "type": "open",
+      "group": "derleme",
+      "topics": [
+        "veri"
+      ],
+      "label": "Microcontroller Soruları · DOCX · 24",
+      "ref": "Microcontroller Soruları · DOCX · 24",
+      "number": "24",
+      "paper": "exams/archive/microcontroller-sorular.docx",
+      "stem": "Which of the following is the correct order of the basic instruction cycle?",
+      "stemHtml": "<p>Which of the following is the correct order of the basic instruction cycle?</p>",
+      "solution": "Fetch, decode, execute. Komutu getir, çöz ve yürüt."
+    }
+  ]
+}

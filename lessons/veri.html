@@ -1,0 +1,33 @@
+<header class="lesson-head">
+  <span class="chip chip--vize">Vize</span> <a href="../resources/slides/01-introduction-to-the-microprocessor-and-computer-part1.pdf">Slayt 01 ↗</a> · <a href="../resources/slides/02-introduction-to-the-microprocessor-and-computer-part2.pdf">Slayt 02 ↗</a>
+  <h1>Veri yolları ve sayı gösterimi</h1>
+  <p class="lead">İşlemci 200H adresinden 37H okudu. Bu iki sayıdan hangisi konumu, hangisi karakteri gösteriyor?</p>
+</header>
+<article class="lesson">
+  <section class="lsec" id="veri-1" data-min="3">
+    <h2>Bir okuma işlemini ayır</h2>
+    <p>Adres yolu (address bus) hücreyi seçer. Denetim yolu (control bus) okuma isteğini taşır. Bellek seçilen hücrenin içeriğini veri yoluna (data bus) koyar.</p>
+    <div class="box box--intuition">Bir sonraki hücre de 37H içerebilir. Adres değişirken veri aynı kalabilir.</div>
+    <div class="quiz" id="veri-test-1">
+      <p class="quiz__q">Bellek okumasında 200H hücresini hangi yol seçer?</p>
+      <button class="quiz__opt">Veri yolu<span class="why">Bu yol seçilmiş hücrenin içeriğini taşır.</span></button>
+      <button class="quiz__opt" data-correct>Adres yolu<span class="why">Hücrenin numarasını taşır.</span></button>
+    </div>
+  </section>
+  <section class="lsec" id="veri-2" data-min="3">
+    <h2>Bitleri nasıl gruplarsın?</h2>
+    <p>37H değerini iki dörtlüye ayır. Üst dörtlü 0011, alt dörtlü 0111 olur. ASCII tablosunda bu desen “7” karakteridir.</p>
+    <div class="box box--example">Aynı desen işaretsiz tamsayı olarak $3 × 16 + 7 = 55$, paketli BCD olarak 37 anlamına gelir.</div>
+    <div class="box box--rule">Paketli BCD’de her dört bit bir onluk basamaktır. A–F desenleri basamak olamaz.</div>
+  </section>
+  <section class="lsec" id="veri-3" data-min="3">
+    <h2>Baytları bellekte izle</h2>
+    <p>Lab 01’deki gibi bir sözcüğü (word) belleğe aktar. 4321H için düşük bayt 21H, yüksek bayt 43H olur. 8086 düşük baytı küçük adrese yazar (little-endian).</p>
+    <div class="box box--trap">200H ve 201H hücrelerini adres sırasıyla okumak 21H, 43H verir. Yazmaçtaki değeri kurarken 43H üst tarafta kalır.</div>
+    <div class="quiz" id="veri-test-3">
+      <p class="quiz__q">100H adresinden başlayan 1234H sözcüğünün ilk baytı nedir?</p>
+      <button class="quiz__opt" data-correct>34H<span class="why">Düşük sekiz bit ilk hücreye gider.</span></button>
+      <button class="quiz__opt">12H<span class="why">Yüksek bayt 101H adresindedir.</span></button>
+    </div>
+  </section>
+</article>

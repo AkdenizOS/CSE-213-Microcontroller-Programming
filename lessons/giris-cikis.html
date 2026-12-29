@@ -1,0 +1,34 @@
+<header class="lesson-head">
+  <span class="chip chip--final">Final</span> <a href="../resources/slides/09-io-interface.pdf">Slayt 09 ↗</a> · <a href="../resources/slides/10-interrupts.pdf">Slayt 10 ↗</a>
+  <h1>Portlar ve kesmeler</h1>
+  <p class="lead">Lab 07’de saatin bir basamağını göstermek için veriyi seç, porta gönder ve işlemcinin bir olaya nasıl yanıt verdiğini izle.</p>
+</header>
+<article class="lesson">
+  <section class="lsec" id="giris-cikis-1" data-min="3">
+    <h2>Rakamdan gösterge desenine</h2>
+    <p>Yedi parçalı gösterge (seven-segment display) için 42 sayısının onlar hanesini bul. AX=42 ve BL=10 iken <code>DIV BL</code> sonrası AL=4, AH=2 olur.</p>
+    <div class="box box--intuition">Tablodaki indis 4 olmalı. <code>XOR AH,AH</code> ile kalanı temizleyip AX’i SI’ya taşı. Aksi halde SI=0204H olur.</div>
+    <div class="quiz" id="giris-cikis-test-1">
+      <p class="quiz__q">AX=57 ve BL=10 (onluk) için DIV BL ardından onlar basamağı nerede?</p>
+      <button class="quiz__opt">AH<span class="why">AH birler basamağı olan 7’yi tutar.</span></button>
+      <button class="quiz__opt" data-correct>AL<span class="why">Bölüm 5 olur.</span></button>
+    </div>
+  </section>
+  <section class="lsec" id="giris-cikis-2" data-min="3">
+    <h2>Port adresi ile veriyi ayır</h2>
+    <p>Quiz 3’te <code>MOV AL,NUMBERS[SI]</code> gösterge desenini okur. <code>MOV DX,2036H</code> çıkış portunu seçer. <code>OUT DX,AL</code> deseni aygıta yollar.</p>
+    <div class="box box--example">Komuttaki sabit port alanı sekiz bittir. 2036H gibi bir port için 16 bitlik DX kullanılır.</div>
+    <div class="box box--rule">Gerçek kipte bir kesme vektörü dört bayttır. $n$ numaralı giriş $4 × n$ adresinde başlar. İlk sözcük IP, ikincisi CS içindir.</div>
+  </section>
+  <section class="lsec" id="giris-cikis-3" data-min="3">
+    <h2>Olayı kim bildiriyor?</h2>
+    <p>Yoklama (polling) döngüsü aygıtın hazır bitini tekrar okur. Kesmede (interrupt) işlemci isteği kabul edince FLAGS, CS ve IP’yi yığına kaydeder, vektörden hizmet yordamına geçer.</p>
+    <div class="box box--trap">8086’da IRET dönüşte IP, CS ve FLAGS değerlerini geri alır. Yordamın değiştirdiği genel yazmaçları ayrıca koru.</div>
+    <div class="quiz" id="giris-cikis-test-3">
+      <p class="quiz__q">8086 kesme dönüşünde FLAGS değerini hangi komut geri yükler?</p>
+      <button class="quiz__opt" data-correct>IRET<span class="why">Dönüş adresiyle birlikte bayrakları alır.</span></button>
+      <button class="quiz__opt">RET<span class="why">Yakın RET yalnız dönüş ofsetini alır.</span></button>
+    </div>
+    <div data-exam-ref="quiz-3-1"></div>
+  </section>
+</article>
